@@ -19,4 +19,4 @@ Switch between the UK and EU entities with the Market control.
 
 Independent concept, not affiliated with or endorsed by Airwallex. All businesses, people and figures are fictional. Fees, FX rates and margins are illustrative. Kai's answers are scripted for the demo.
 
-Single HTML file, no build step, no analytics or cookies. Fonts load from Google Fonts.
+Two static HTML files, the prototype and the brief. No build step, no analytics or cookies. Fonts load from Google Fonts.
